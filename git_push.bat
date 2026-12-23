@@ -1,8 +1,8 @@
 @echo off
 setlocal
 
-cd /d "%~dp0"
-
+cd /d "%~dp0"   
+   
 set /p "COMMIT_MESSAGE=Enter commit comment: "
 
 if "%COMMIT_MESSAGE%"=="" (
